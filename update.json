@@ -1,1 +1,1 @@
-{"versionCode": 7, "versionName": "1.0.6", "apkUrl": "https://github.com/loczenix/mailpe/releases/download/v1.0.6/app-debug-v1.0.6.apk", "changelog": "In-app auto-update: the app now checks for new versions itself and installs them without leaving APK files in storage."}
+{"versionCode": 8, "versionName": "1.0.7", "apkUrl": "https://github.com/loczenix/mailpe/releases/download/v1.0.7/app-debug-v1.0.7.apk", "changelog": "Inbox now shows when mail fails to load, with a Retry button — instead of looking empty."}
