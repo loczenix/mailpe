@@ -1,1 +1,1 @@
-{"versionCode": 8, "versionName": "1.0.7", "apkUrl": "https://github.com/loczenix/mailpe/releases/download/v1.0.7/app-debug-v1.0.7.apk", "changelog": "Inbox now shows when mail fails to load, with a Retry button — instead of looking empty."}
+{"versionCode": 9, "versionName": "1.0.8", "apkUrl": "https://github.com/loczenix/mailpe/releases/download/v1.0.8/app-debug-v1.0.8.apk", "changelog": "Fixes the 'Too many tries' rate-limit problem: the app now asks the mail service far less often and waits properly when it is rate-limited."}
