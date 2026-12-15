@@ -1,1 +1,1 @@
-{"versionCode": 15, "versionName": "1.0.14", "apkUrl": "https://github.com/loczenix/mailpe/releases/download/v1.0.14/app-debug-v1.0.14.apk", "changelog": "Duplicate address merge fixed: one row per address, all mail kept."}
+{"versionCode": 16, "versionName": "1.0.15", "apkUrl": "https://github.com/loczenix/mailpe/releases/download/v1.0.15/app-debug-v1.0.15.apk", "changelog": "Instant address creation: new address shows at the top immediately."}
